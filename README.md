@@ -11,6 +11,8 @@ A small working agreement for AI coding agents, vendored into repositories as
   the `citation-substance-review` skill: checking that a research document's
   citations exist and support its claims.
 - [website-design](skills/website-design/SKILL.md) covers website design, frontend implementation and review.
+- [visual-web-reading](skills/visual-web-reading/SKILL.md) covers reading
+  permitted visible content when screenshots are the right source.
 
 A repository's own `AGENTS.md` supplies local facts (how to release, where data
 lives, which risks are specific to it) and points agents at

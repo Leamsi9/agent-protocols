@@ -24,6 +24,7 @@ def test_install_vendors_package_removes_retired_files_and_keeps_local(tmp_path,
     assert lock["version"] == (PACKAGE / "VERSION").read_text().strip()
     assert "work-protocol.md" in lock["files"]
     assert "skills/website-design/SKILL.md" in lock["files"]
+    assert "skills/visual-web-reading/SKILL.md" in lock["files"]
     assert (vendor / "work-protocol.md").is_file()
     assert not (vendor / "substantive-work-protocol.md").exists()
     assert (vendor / "local" / "routing.json").read_text() == "{}"
