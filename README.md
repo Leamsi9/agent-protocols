@@ -1,6 +1,6 @@
 # Agent Protocols
 
-Version `0.1.1`
+Version `0.1.2`
 
 A small working agreement for AI coding agents, vendored into repositories as
 `agent-protocols/`.
@@ -29,6 +29,10 @@ This copies the package files into `agent-protocols/`, removes package files
 that a newer version no longer ships, and writes `agent-protocols.lock.json`
 (version, source commit and file checksums). Repository-owned files such as
 `agent-protocols/local/` are left alone. Commit the result.
+
+If neither root `AGENTS.md` nor `CLAUDE.md` mentions `agent-protocols`, the
+installer prints a warning after a successful install or update. Point the
+applicable file at `agent-protocols/work-protocol.md` so agents can find it.
 
 ## Migrating from 0.0.x
 

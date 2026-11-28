@@ -42,6 +42,22 @@ def shipped_files():
                 yield child.relative_to(PACKAGE)
 
 
+def warn_if_unreferenced(target):
+    for name in ("AGENTS.md", "CLAUDE.md"):
+        try:
+            instructions = (target / name).read_text(encoding="utf-8", errors="replace")
+        except OSError:
+            continue
+        if "agent-protocols" in instructions.casefold():
+            return
+    print(
+        "Warning: no agent-protocols reference found in root AGENTS.md or CLAUDE.md. "
+        "Agents may miss the package; point the applicable file at "
+        "agent-protocols/work-protocol.md.",
+        file=sys.stderr,
+    )
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--target", type=Path, help="repository root (default: current Git root)")
@@ -78,6 +94,7 @@ def main(argv=None):
     }
     (target / "agent-protocols.lock.json").write_text(json.dumps(lock, indent=2) + "\n")
     print(f"agent-protocols {lock['version']} ({lock['commit'][:8]}): {len(hashes)} files")
+    warn_if_unreferenced(target)
 
 
 if __name__ == "__main__":
