@@ -26,6 +26,9 @@ takes precedence; the user's explicit instructions take precedence over both.
 7. **Report plainly:** what changed, what you checked and how, and what you did
    not check.
 
+Use the [website design skill](skills/website-design/SKILL.md) when designing
+or reviewing a web interface.
+
 ## Where extra care is required
 
 Apply proportionate safeguards to these concrete risks, and to similar ones you

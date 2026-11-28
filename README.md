@@ -1,6 +1,6 @@
 # Agent Protocols
 
-Version `0.1.0`
+Version `0.1.1`
 
 A small working agreement for AI coding agents, vendored into repositories as
 `agent-protocols/`.
@@ -10,6 +10,7 @@ A small working agreement for AI coding agents, vendored into repositories as
 - [citation-verification-protocol.md](citation-verification-protocol.md) and
   the `citation-substance-review` skill: checking that a research document's
   citations exist and support its claims.
+- [website-design](skills/website-design/SKILL.md) covers website design, frontend implementation and review.
 
 A repository's own `AGENTS.md` supplies local facts (how to release, where data
 lives, which risks are specific to it) and points agents at
