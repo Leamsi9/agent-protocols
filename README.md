@@ -1,6 +1,6 @@
 # Agent Protocols
 
-Version `0.1.2`
+Version `0.1.4`
 
 A small working agreement for AI coding agents, vendored into repositories as
 `agent-protocols/`.
@@ -13,6 +13,8 @@ A small working agreement for AI coding agents, vendored into repositories as
 - [website-design](skills/website-design/SKILL.md) covers website design, frontend implementation and review.
 - [visual-web-reading](skills/visual-web-reading/SKILL.md) covers reading
   permitted visible content when screenshots are the right source.
+- [leam-chrome](skills/leam-chrome/SKILL.md) covers lazy-loaded content and
+  interactive forms through the registered Leam browser.
 
 A repository's own `AGENTS.md` supplies local facts (how to release, where data
 lives, which risks are specific to it) and points agents at
