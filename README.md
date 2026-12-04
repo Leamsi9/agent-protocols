@@ -1,6 +1,6 @@
 # Agent Protocols
 
-Version `0.1.4`
+Version `0.1.5`
 
 A small working agreement for AI coding agents, vendored into repositories as
 `agent-protocols/`.

@@ -29,6 +29,19 @@ takes precedence; the user's explicit instructions take precedence over both.
 Use the [website design skill](skills/website-design/SKILL.md) when designing
 or reviewing a web interface.
 
+## Self-contained tasks
+
+When a task needs neither a role system prompt nor additional conversation
+context, give the model only a dedicated task prompt and the required inputs.
+Examples include routine judgments, a maintainer's check and advice on Backlog
+wording. Use deterministic tools directly when the task needs no inference.
+
+Try an available, approved local model first. Otherwise use the smallest
+capable model the workflow permits. Start at the lowest effective effort.
+When calibrating a new workflow, verify a concrete task outcome and increase
+effort or model capability only as needed to pass that check. Keep private
+inputs, permissions and any changes within the workflow's explicit boundaries.
+
 ## Where extra care is required
 
 Apply proportionate safeguards to these concrete risks, and to similar ones you
